@@ -13,6 +13,10 @@ class ContactController {
         $contacts = $this->contact->getContacts();
         require __DIR__ . '/../views/contacts.php';
     }
+    
+    public function showAddForm() {
+    require __DIR__ . '/../views/add.php';
+}
 
     public function add($name, $email, $phone) {
         if (!$this->validate($name, $email, $phone)) {

@@ -8,6 +8,9 @@
 
     <h1>Contact Hub</h1>
     <h2>Contact List</h2>
+    
+    <a href="index.php?action=add">Add Contact</a>
+<br><br>
 
     <table border="1" cellpadding="10">
         <thead>
