@@ -1,0 +1,118 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #faf7ef;
+    background-image: radial-gradient(#d8d3c9 1px, transparent 1px);
+    background-size: 22px 22px;
+    color: #333333;
+    font-family: "Comic Sans MS", cursive;
+    max-width: 1100px;
+    margin: 50px auto;
+    padding: 25px;
+}
+
+h1 {
+    font-size: 42px;
+    color: #333333;
+    text-align: center;
+}
+
+h2 {
+    font-size: 26px;
+    margin-bottom: 25px;
+}
+
+table {
+    width: 100%;
+    background-color: #fffdf8;
+    border: 2px solid #333333;
+    border-radius: 15px 5px 12px 7px;
+    border-collapse: separate;
+    border-spacing: 0;
+    box-shadow: 5px 5px 0 #d9c9ed;
+}
+
+th {
+    background-color: #e6dcf5;
+    padding: 16px;
+}
+
+td {
+    padding: 15px;
+}
+
+th, td {
+    border: none;
+    border-bottom: 1px dashed #aaa;
+    text-align: left;
+}
+
+a, button {
+    display: inline-block;
+    background-color: #e6dcf5;
+    color: #333333;
+    border: 2px solid #333333;
+    border-radius: 8px 3px 10px 5px;
+    padding: 10px 16px;
+    font-family: inherit;
+    font-size: 15px;
+    text-decoration: none;
+    cursor: pointer;
+    box-shadow: 3px 3px 0 #333333;
+    margin: 5px;
+}
+
+a:hover, button:hover {
+    background-color: #d2bce9;
+    transform: translateY(-2px);
+}
+
+button[onclick],
+form[action*="delete"] button {
+    background-color: #f5d1d1;
+}
+
+label {
+    display: block;
+    margin-bottom: 8px;
+}
+
+input:not([type="hidden"]) {
+    width: 100%;
+    max-width: 400px;
+    padding: 12px;
+    background-color: #fffdf8;
+    border: 2px solid #333333;
+    border-radius: 7px 3px 9px 5px;
+    font-family: inherit;
+    font-size: 16px;
+}
+
+input:focus {
+    outline: 3px solid #d9c9ed;
+}
+body > form:not([action*="logout"]) {
+    max-width: 460px;
+    margin: 30px auto;
+    padding: 30px;
+    background-color: #fffdf8;
+    border: 2px solid #333333;
+    border-radius: 15px 5px 12px 7px;
+    box-shadow: 6px 6px 0 #d9c9ed;
+}
+
+body > form input:not([type="hidden"]) {
+    max-width: 100%;
+}
+
+body > form:not([action*="logout"]) button {
+    width: 100%;
+    margin: 0;
+}
+
+body > a[href="index.php"] {
+    display: table;
+    margin: 20px auto;
+}

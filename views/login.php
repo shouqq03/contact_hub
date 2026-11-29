@@ -2,7 +2,8 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <title>Admin Login</title>
+    <title>Add Contact</title>
+    <link rel="stylesheet" href="assets/style.css">
 </head>
 <body>
 
