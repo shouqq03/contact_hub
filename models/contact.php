@@ -6,6 +6,13 @@ class Contact {
     public function __construct($conn) {
         $this->conn = $conn;
     }
+    
+    public function getContact($id) {
+    $query = "SELECT * FROM contacts WHERE id = ?";
+    $statement = $this->conn->prepare($query);
+    $statement->execute([$id]);
+    return $statement->fetch();
+}
 
     public function getContacts() {
     $query = "SELECT * FROM contacts";

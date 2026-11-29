@@ -13,10 +13,21 @@ class ContactController {
         $contacts = $this->contact->getContacts();
         require __DIR__ . '/../views/contacts.php';
     }
-    
+
     public function showAddForm() {
-    require __DIR__ . '/../views/add.php';
-}
+        require __DIR__ . '/../views/add.php';
+    }
+
+    public function showEditForm($id) {
+        $contact = $this->contact->getContact($id);
+
+        if (!$contact) {
+            http_response_code(404);
+            exit('Contact not found.');
+        }
+
+        require __DIR__ . '/../views/edit.php';
+    }
 
     public function add($name, $email, $phone) {
         if (!$this->validate($name, $email, $phone)) {
@@ -49,4 +60,4 @@ class ContactController {
             && strlen($email) <= 255
             && preg_match('/^\+?[0-9]{7,15}$/', trim($phone));
     }
-} 
+}
