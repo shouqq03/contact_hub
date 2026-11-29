@@ -9,8 +9,15 @@
     <h1>Contact Hub</h1>
     <h2>Contact List</h2>
     
+<?php if (!empty($_SESSION['admin'])): ?>
+
     <a href="index.php?action=add">Add Contact</a>
-<br><br>
+
+<?php else: ?>
+
+    <a href="index.php?action=login">Admin Login</a>
+
+<?php endif; ?><br><br>
 
     <table border="1" cellpadding="10">
         <thead>
