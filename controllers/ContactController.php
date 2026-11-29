@@ -1,6 +1,6 @@
 <?php
 
-require_once __DIR__ . '/../models/Contact.php';
+require_once __DIR__ . '/../models/contact.php';
 
 class ContactController {
     private $contact;
