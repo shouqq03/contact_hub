@@ -63,8 +63,5 @@ ChatGPT was used as an assistant during project development, including coding, d
 
 Other sources or tools used: [None]
 
-Student Name: [***REMOVED***]
+Student Name: [Shouq]
 
-Student ID: [***REMOVED***]
-
-Signature: [***REMOVED***]
