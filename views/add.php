@@ -9,6 +9,8 @@
     <h1>Add Contact</h1>
 
     <form action="index.php?action=add" method="POST">
+        <input type="hidden" name="csrf_token"
+       value="<?= htmlspecialchars($_SESSION['csrf_token']) ?>">
 
         <label>Name:</label>
         <input type="text" name="name" maxlength="80" required>
